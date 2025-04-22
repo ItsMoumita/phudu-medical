@@ -1,0 +1,58 @@
+[
+    {
+      "image": "https://www.google.com/search?q=doctors+image&rlz=1C1YTUH_enBD1028BD1028&oq=doctors+image&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORiABDIJCAEQABgKGIAEMgkIAhAAGAoYgAQyCQgDEAAYChiABDIJCAQQABgKGIAEMgkIBRAAGAoYgAQyCQgGEAAYChiABDIJCAcQABgKGIAEMgkICBAAGAoYgAQyBwgJEAAYgATSAQg2NjYxajBqN6gCALACAA&sourceid=chrome&ie=UTF-8#vhid=X50VpLGUiSxzgM&vssid=_rd4HaL6_M8WK4-EP_Nba8A8_38",
+      "name": "Dr. Arif Rahman",
+      "education": "MBBS, FCPS (Medicine)",
+      "speciality": "Cardiologist",
+      "experience": "12 years",
+      "registrationNumber": "BMC-20110234",
+      "designation": "Associate Professor",
+      "workplace": "Bangabandhu Sheikh Mujib Medical University",
+      "fee": "BDT 800"
+    },
+    {
+      "image": "https://media.istockphoto.com/id/1372002650/photo/cropped-portrait-of-an-attractive-young-female-doctor-standing-with-her-arms-folded-in-the.jpg?s=612x612&w=0&k=20&c=o1QtStNsowOU0HSof6xQ_jZMglU8ZK565gHd655U6S4=",
+      "name": "Dr. Nusrat Jahan",
+      "education": "MBBS, DGO, MS (Gynae)",
+      "speciality": "Gynecologist",
+      "experience": "9 years",
+      "registrationNumber": "BMC-20140876",
+      "designation": "Consultant",
+      "workplace": "Dhaka Medical College Hospital",
+      "fee": "BDT 700"
+    },
+    {
+      "image": "https://www.google.com/search?q=doctors+image&rlz=1C1YTUH_enBD1028BD1028&oq=doctors+image&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORiABDIJCAEQABgKGIAEMgkIAhAAGAoYgAQyCQgDEAAYChiABDIJCAQQABgKGIAEMgkIBRAAGAoYgAQyCQgGEAAYChiABDIJCAcQABgKGIAEMgkICBAAGAoYgAQyBwgJEAAYgATSAQg2NjYxajBqN6gCALACAA&sourceid=chrome&ie=UTF-8#vhid=tJIQMR_3p54dyM&vssid=_rd4HaL6_M8WK4-EP_Nba8A8_38",
+      "name": "Dr. Saiful Islam",
+      "education": "MBBS, MD (Neurology)",
+      "speciality": "Neurologist",
+      "experience": "15 years",
+      "registrationNumber": "BMC-20070987",
+      "designation": "Professor",
+      "workplace": "Ibrahim Cardiac Hospital & Research Institute",
+      "fee": "BDT 1000"
+    },
+    {
+      "image": "https://plus.unsplash.com/premium_photo-1658506671316-0b293df7c72b?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+      "name": "Dr. Farhana Ahmed",
+      "education": "MBBS, FCPS (Dermatology)",
+      "speciality": "Dermatologist",
+      "experience": "7 years",
+      "registrationNumber": "BMC-20160543",
+      "designation": "Assistant Professor",
+      "workplace": "United Hospital Dhaka",
+      "fee": "BDT 600"
+    },
+    {
+      "image": "https://plus.unsplash.com/premium_photo-1661580574627-9211124e5c3f?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZG9jdG9yfGVufDB8fDB8fHww",
+      "name": "Dr. Kamrul Hasan",
+      "education": "MBBS, MS (Orthopedics)",
+      "speciality": "Orthopedic Surgeon",
+      "experience": "10 years",
+      "registrationNumber": "BMC-20110214",
+      "designation": "Consultant",
+      "workplace": "Square Hospital Ltd.",
+      "fee": "BDT 900"
+    }
+  ]
+  

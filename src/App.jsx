@@ -1,15 +1,12 @@
-import { Outlet, Link, useMatches } from 'react-router-dom';
-import Navbar from './Components/Navbar';
+import React from "react";
+import { Outlet } from "react-router";
+
 
 const App = () => {
-  const matches = useMatches();
-  const current = matches[matches.length - 1];
-  const showFooter = current?.handle?.showFooter ?? true;
+ 
   return (
     <div>
-      <Navbar/>
-      <Outlet />
-      {showFooter && "footer"}
+      <Outlet/>
     </div>
   );
 };

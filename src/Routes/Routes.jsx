@@ -1,15 +1,16 @@
 import { createBrowserRouter } from 'react-router-dom';
-import App from '../App';
+// import App from '../App';
 import Home from '../Pages/Home';
 import Contact from '../Pages/Contact';
 import Bookings from '../Pages/Bookings';
 import Blogs from '../Pages/Blogs';
 import Error from '../Pages/Error';
+import MainLayout from '../Layouts/MainLayout';
 
 const router = createBrowserRouter([
   {
     path: '/',
-    element: <App />,
+    element: <MainLayout/>,
     children: [
       { path: '/',
         element: <Home />,

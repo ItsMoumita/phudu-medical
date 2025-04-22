@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 
 const Navbar = () => {
     return (
-        <div className="navbar  w-11/12 mx-auto px-4">
+        <div className="navbar  w-10/12 mx-auto px-4 py-2 md:py-4 md:mb-4">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -48,7 +48,7 @@ const Navbar = () => {
           </ul>
         </div>
         <div className="navbar-end">
-        <Link to="" class="inline-flex items-center justify-center w-full px-6 py-2 text-base font-bold leading-6 text-white bg-indigo-600 border border-transparent rounded-full md:w-auto hover:bg-indigo-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-600">
+        <Link to="" className="inline-flex items-center justify-center  px-6 md:px-8 py-2 text-base font-bold leading-6 text-white bg-indigo-600 border border-transparent rounded-full md:w-auto hover:bg-indigo-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-600 cursor-pointer">
         Emergency
         </Link>
         </div>

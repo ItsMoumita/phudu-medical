@@ -1,0 +1,36 @@
+import { createBrowserRouter } from 'react-router-dom';
+import App from '../App';
+import Home from '../Pages/Home';
+import Contact from '../Pages/Contact';
+import Bookings from '../Pages/Bookings';
+import Blogs from '../Pages/Blogs';
+import Error from '../Pages/Error';
+
+const router = createBrowserRouter([
+  {
+    path: '/',
+    element: <App />,
+    children: [
+      { path: '/',
+        element: <Home />,
+        handle: { showFooter: true }  },
+      { path: '/bookings', 
+        element: <Bookings/>,
+        handle: { showFooter: true }  },
+      { path: '/blogs', 
+        element: <Blogs/>,
+        handle: { showFooter: true }  },
+      { path: '/contact', 
+        element: <Contact /> ,
+        handle: { showFooter: true } },
+        {
+          path: '*',
+          element: <Error/>,
+          handle: { showFooter: false }
+        },
+    ]
+  }
+ 
+]);
+
+export default router;

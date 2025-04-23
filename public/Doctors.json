@@ -1,6 +1,7 @@
 [
     {
-      "image": "https://www.google.com/search?q=doctors+image&rlz=1C1YTUH_enBD1028BD1028&oq=doctors+image&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORiABDIJCAEQABgKGIAEMgkIAhAAGAoYgAQyCQgDEAAYChiABDIJCAQQABgKGIAEMgkIBRAAGAoYgAQyCQgGEAAYChiABDIJCAcQABgKGIAEMgkICBAAGAoYgAQyBwgJEAAYgATSAQg2NjYxajBqN6gCALACAA&sourceid=chrome&ie=UTF-8#vhid=X50VpLGUiSxzgM&vssid=_rd4HaL6_M8WK4-EP_Nba8A8_38",
+      "id": 1,
+      "image": "https://www.google.com/search?q=doctors+image#vhid=X50VpLGUiSxzgM",
       "name": "Dr. Arif Rahman",
       "education": "MBBS, FCPS (Medicine)",
       "speciality": "Cardiologist",
@@ -11,7 +12,8 @@
       "fee": "BDT 800"
     },
     {
-      "image": "https://media.istockphoto.com/id/1372002650/photo/cropped-portrait-of-an-attractive-young-female-doctor-standing-with-her-arms-folded-in-the.jpg?s=612x612&w=0&k=20&c=o1QtStNsowOU0HSof6xQ_jZMglU8ZK565gHd655U6S4=",
+      "id": 2,
+      "image": "https://media.istockphoto.com/id/1372002650/photo/cropped-portrait-of-an-attractive-young-female-doctor.jpg",
       "name": "Dr. Nusrat Jahan",
       "education": "MBBS, DGO, MS (Gynae)",
       "speciality": "Gynecologist",
@@ -22,7 +24,8 @@
       "fee": "BDT 700"
     },
     {
-      "image": "https://www.google.com/search?q=doctors+image&rlz=1C1YTUH_enBD1028BD1028&oq=doctors+image&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORiABDIJCAEQABgKGIAEMgkIAhAAGAoYgAQyCQgDEAAYChiABDIJCAQQABgKGIAEMgkIBRAAGAoYgAQyCQgGEAAYChiABDIJCAcQABgKGIAEMgkICBAAGAoYgAQyBwgJEAAYgATSAQg2NjYxajBqN6gCALACAA&sourceid=chrome&ie=UTF-8#vhid=tJIQMR_3p54dyM&vssid=_rd4HaL6_M8WK4-EP_Nba8A8_38",
+      "id": 3,
+      "image": "https://www.google.com/search?q=doctors+image#vhid=tJIQMR_3p54dyM",
       "name": "Dr. Saiful Islam",
       "education": "MBBS, MD (Neurology)",
       "speciality": "Neurologist",
@@ -33,7 +36,8 @@
       "fee": "BDT 1000"
     },
     {
-      "image": "https://plus.unsplash.com/premium_photo-1658506671316-0b293df7c72b?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+      "id": 4,
+      "image": "https://plus.unsplash.com/premium_photo-1658506671316-0b293df7c72b",
       "name": "Dr. Farhana Ahmed",
       "education": "MBBS, FCPS (Dermatology)",
       "speciality": "Dermatologist",
@@ -44,7 +48,8 @@
       "fee": "BDT 600"
     },
     {
-      "image": "https://plus.unsplash.com/premium_photo-1661580574627-9211124e5c3f?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZG9jdG9yfGVufDB8fDB8fHww",
+      "id": 5,
+      "image": "https://plus.unsplash.com/premium_photo-1661580574627-9211124e5c3f",
       "name": "Dr. Kamrul Hasan",
       "education": "MBBS, MS (Orthopedics)",
       "speciality": "Orthopedic Surgeon",
@@ -53,6 +58,91 @@
       "designation": "Consultant",
       "workplace": "Square Hospital Ltd.",
       "fee": "BDT 900"
+    },
+    {
+      "id": 6,
+      "image": "https://images.unsplash.com/photo-1607746882042-944635dfe10e",
+      "name": "Dr. Zinia Akter",
+      "education": "MBBS, FCPS (Pediatrics)",
+      "speciality": "Pediatrician",
+      "experience": "11 years",
+      "registrationNumber": "BMC-20120111",
+      "designation": "Consultant",
+      "workplace": "Apollo Hospital",
+      "fee": "BDT 750"
+    },
+    {
+      "id": 7,
+      "image": "https://images.unsplash.com/photo-1622345816455-181ec4adf18d",
+      "name": "Dr. Mizanur Rahman",
+      "education": "MBBS, MS (ENT)",
+      "speciality": "ENT Specialist",
+      "experience": "13 years",
+      "registrationNumber": "BMC-20100321",
+      "designation": "Senior Consultant",
+      "workplace": "Ibn Sina Hospital",
+      "fee": "BDT 850"
+    },
+    {
+      "id": 8,
+      "image": "https://images.unsplash.com/photo-1606248897732-2c354d1a1395",
+      "name": "Dr. Rina Akter",
+      "education": "MBBS, MD (Nephrology)",
+      "speciality": "Nephrologist",
+      "experience": "10 years",
+      "registrationNumber": "BMC-20120345",
+      "designation": "Associate Professor",
+      "workplace": "Birdem General Hospital",
+      "fee": "BDT 950"
+    },
+    {
+      "id": 9,
+      "image": "https://images.unsplash.com/photo-1550831107-1553da8c8464",
+      "name": "Dr. Tanvir Ahmed",
+      "education": "MBBS, FCPS (Urology)",
+      "speciality": "Urologist",
+      "experience": "8 years",
+      "registrationNumber": "BMC-20150933",
+      "designation": "Consultant",
+      "workplace": "Green Life Hospital",
+      "fee": "BDT 800"
+    },
+    {
+      "id": 10,
+      "image": "https://images.unsplash.com/photo-1612349316305-364b5d4a3f36",
+      "name": "Dr. Sumaiya Chowdhury",
+      "education": "MBBS, FCPS (Psychiatry)",
+      "speciality": "Psychiatrist",
+      "experience": "6 years",
+      "registrationNumber": "BMC-20170888",
+      "designation": "Lecturer",
+      "workplace": "National Institute of Mental Health",
+      "fee": "BDT 500"
+    },
+    {
+      "id": 11,
+      "image": "https://images.unsplash.com/photo-1605408499391-6368c2d0f53b",
+      "name": "Dr. Asif Mahmud",
+      "education": "MBBS, FCPS (Radiology)",
+      "speciality": "Radiologist",
+      "experience": "9 years",
+      "registrationNumber": "BMC-20130144",
+      "designation": "Assistant Professor",
+      "workplace": "Popular Diagnostic Center",
+      "fee": "BDT 650"
+    },
+    {
+      "id": 12,
+      "image": "https://images.unsplash.com/photo-1605902711622-cfb43c4437d7",
+      "name": "Dr. Lina Hossain",
+      "education": "MBBS, FCPS (Ophthalmology)",
+      "speciality": "Ophthalmologist",
+      "experience": "14 years",
+      "registrationNumber": "BMC-20100088",
+      "designation": "Consultant",
+      "workplace": "Eye Care Hospital",
+      "fee": "BDT 850"
     }
   ]
+  
   

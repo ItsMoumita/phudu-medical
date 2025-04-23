@@ -14,6 +14,7 @@ const router = createBrowserRouter([
     children: [
       { path: '/',
         element: <Home />,
+        loader: () => fetch("Doctors.json"),
         handle: { showFooter: true }  },
       { path: '/bookings', 
         element: <Bookings/>,

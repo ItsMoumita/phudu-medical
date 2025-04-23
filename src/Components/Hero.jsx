@@ -12,6 +12,10 @@ const Hero = () => {
 
             <input type="submit" value="Search" className='inline-flex items-center justify-center px-6 md:px-8 py-3 text-base font-bold leading-6 text-white bg-indigo-600 border border-transparent rounded-full hover:bg-indigo-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-600 cursor-pointer'/>
         </form>
+         <div className='flex w-full flex-col md:flex-row gap-4'>
+             <img className='w-1/2 h-[350px] rounded-2xl object-cover' src="https://i.ibb.co.com/wrzhWBZf/bg-img1.jpg" alt="bannar image" />
+             <img className='w-1/2 h-[350px] rounded-2xl object-cover' src="https://i.ibb.co.com/TxnCgWLF/bg-img2.jpg" alt="bannar image" />
+         </div>
          </div>
        </div>
     );

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router';
+import { Link, NavLink } from 'react-router';
 
 const Navbar = () => {
     return (
@@ -12,17 +12,17 @@ const Navbar = () => {
             <ul
               tabIndex={0}
               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-               <li>
-                <Link to="/">Home</Link>
+                <li>
+                <NavLink to="/" className={({ isActive }) => isActive ? 'text-indigo-600 font-bold' : 'text-black'}>Home</NavLink>
             </li>
             <li>
-                <Link to="/bookings">My-Bookings</Link>
+                <NavLink to="/bookings" className={({ isActive }) => isActive ? 'text-indigo-600 font-bold' : 'text-black'}>My-Bookings</NavLink>
             </li>
             <li>
-                <Link to="/blogs">Blogs</Link>
+                <NavLink to="/blogs" className={({ isActive }) => isActive ? 'text-indigo-600 font-bold' : 'text-black'}>Blogs</NavLink>
             </li>
             <li>
-                <Link to="/contact">Contact Us</Link>
+                <NavLink to="/contact" className={({ isActive }) => isActive ? 'text-indigo-600 font-bold' : 'text-black'}>Contact Us</NavLink>
             </li>
             </ul>
           </div>
@@ -34,16 +34,16 @@ const Navbar = () => {
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1 text-lg">
             <li>
-                <Link to="/">Home</Link>
+                <NavLink to="/" className={({ isActive }) => isActive ? 'text-indigo-600 font-bold' : 'text-black'}>Home</NavLink>
             </li>
             <li>
-                <Link to="/bookings">My-Bookings</Link>
+                <NavLink to="/bookings" className={({ isActive }) => isActive ? 'text-indigo-600 font-bold' : 'text-black'}>My-Bookings</NavLink>
             </li>
             <li>
-                <Link to="/blogs">Blogs</Link>
+                <NavLink to="/blogs" className={({ isActive }) => isActive ? 'text-indigo-600 font-bold' : 'text-black'}>Blogs</NavLink>
             </li>
             <li>
-                <Link to="/contact">Contact Us</Link>
+                <NavLink to="/contact" className={({ isActive }) => isActive ? 'text-indigo-600 font-bold' : 'text-black'}>Contact Us</NavLink>
             </li>
           </ul>
         </div>

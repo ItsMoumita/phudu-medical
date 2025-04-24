@@ -27,7 +27,7 @@ const Navbar = () => {
             </ul>
           </div>
           <div className='flex justify-center items-center gap-2'>
-            <img className='w-[45.6px] h-[45.6px]' src="https://i.ibb.co.com/pvzmfLKY/logo.png" alt="Logo picture" />
+            <img className='w-[45.6px] h-[45.6px]' src="https://i.ibb.co.com/RGzm2j4H/logo.png" alt="Logo picture" />
           <Link className="font-bold text-2xl">Phudu</Link>
           </div>
         </div>

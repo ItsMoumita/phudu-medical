@@ -13,7 +13,9 @@ const MainLayout = () => {
     <>
       <Navbar/>
           <Outlet />
+          
           {showFooter && <Footer/>}
+    
       
     </>
   )

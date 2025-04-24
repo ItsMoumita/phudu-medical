@@ -6,6 +6,7 @@ import Bookings from '../Pages/Bookings';
 import Blogs from '../Pages/Blogs';
 import Error from '../Pages/Error';
 import MainLayout from '../Layouts/MainLayout';
+import DoctorDetails from '../Pages/DoctorDetails';
 
 const router = createBrowserRouter([
   {
@@ -24,7 +25,22 @@ const router = createBrowserRouter([
         handle: { showFooter: true }  },
       { path: '/contact', 
         element: <Contact /> ,
-        handle: { showFooter: true } },
+        handle: { showFooter: false } },
+        {
+          path: '/doctor/:id',
+          element: <DoctorDetails />,
+          loader: async ({ params }) => {
+            const response = await fetch('/Doctors.json');
+            const data = await response.json();
+             return  data.find(doctor => doctor.id === parseInt(params.id));
+          },
+          handle: { showFooter: true }
+        },
+        {
+          path: '/bookings',
+          element: <Bookings/>,
+          handle: { showFooter: true }
+        },
         {
           path: '*',
           element: <Error/>,

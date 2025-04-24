@@ -13,7 +13,7 @@ const Doctor = ({doctor}) => {
           alt="Doctor"
         />
         <div className="p-4">
-          {/* Pills */}
+     
           <div className="flex flex-wrap gap-2 mb-3">
             <span className="px-3 py-1 text-sm font-medium text-green-700 bg-green-100 rounded-full">
               Available
@@ -23,7 +23,7 @@ const Doctor = ({doctor}) => {
             </span>
           </div>
   
-          {/* Name & Degree */}
+      
           <h3 className="text-lg font-semibold text-gray-800">
            {name}
           </h3>
@@ -31,14 +31,19 @@ const Doctor = ({doctor}) => {
             {specialization}
           </p>
   
-          {/* Registration */}
-          <p className="text-sm text-gray-500">
+        
+          <p className="text-sm text-gray-500 mb-6">
             <span className="mr-1">®</span>Reg No: {registrationNumber}
           </p>
   
          
-          <Link to="" className="mt-8 inline-flex items-center justify-center  px-6 md:px-8 py-2 text-base font-bold leading-6 text-white bg-indigo-600 border border-transparent rounded-full md:w-auto hover:bg-indigo-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-600 cursor-pointer">View Details
-        </Link>
+          <Link to="#_" className="relative inline-flex items-center justify-center p-4 px-6 py-3 overflow-hidden font-medium text-indigo-600 transition duration-300 ease-out border-2 border-indigo-500 rounded-full shadow-md group">
+     <span className="absolute inset-0 flex items-center justify-center w-full h-full text-white duration-300 -translate-x-full bg-indigo-500 group-hover:translate-x-0 ease">
+         <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+     </span>
+     <span className="absolute flex items-center justify-center w-full h-full text-indigo-500 transition-all duration-300 transform group-hover:translate-x-full ease">View Details</span>
+     <span class="relative invisible">View details</span>
+ </Link>
         </div>
       </div>
         </div>

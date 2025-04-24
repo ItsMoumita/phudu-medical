@@ -1,5 +1,8 @@
+import Error from "./Error";
 const Contact = () => {
-    return <h2>Contact Page</h2>;
+    return (
+      <Error/>
+    );
   };
   
   export default Contact;

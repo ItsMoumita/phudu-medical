@@ -8,7 +8,7 @@ const Doctor = ({doctor}) => {
         <div className='w-10/12 mx-auto'>
             <div className="rounded-2xl overflow-hidden shadow-md p-4 bg-white">
         <img
-          className="w-full object-fill h-56 object-cover rounded-2xl"
+          className="w-full object-fill h-56  rounded-2xl"
           src={image}
           alt="Doctor"
         />
